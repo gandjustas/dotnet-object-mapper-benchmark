@@ -157,7 +157,7 @@ The benchmark results will be displayed in the console and exported to a `Benchm
 | AutoMapper | 16.1.1 | Reflection-based object mapper |
 | Mapster | 10.0.6 | Configuration-based object mapper |
 | Riok.Mapperly | 4.3.1 | Source-generated object mapper |
-| FusionMapper | 1.1.3 | Zero-configuration source-generated object mapper |
+| FusionMapper | 1.2.0 | Zero-configuration source-generated object mapper |
 
 ## 📚 References
 
